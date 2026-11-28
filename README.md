@@ -97,7 +97,7 @@ SW융합아이디어톤 1위 아이디어를 앱으로 개발 · 설계와 구�
 
 ## Certificates & Activities
 
-정보처리기사 · GDGoC Sahmyook University Member (2025–2026)
+정보처리기사 · SQLD · GDGoC Sahmyook University Member (2025–2026)
 
 <br>
 
