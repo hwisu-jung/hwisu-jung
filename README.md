@@ -1,6 +1,7 @@
 # 정휘수 | Android · AI 앱 개발
 
-Android 팀 프로젝트 두 건을 진행했습니다. 알고리즘은 Java로, SQL은 MySQL로 준비하고 있습니다.
+공공데이터와 AI를 활용한 Android 앱을 개발했습니다. 복지정책 데이터 연동과 건강 리포트 검증을 맡았습니다.  
+코딩테스트는 Java로 알고리즘을, MySQL로 SQL을 준비하고 있습니다.
 
 ## 수상 · 대표 활동
 
@@ -18,16 +19,14 @@ Android 팀 프로젝트 두 건을 진행했습니다. 알고리즘은 Java로,
 혈당·복약·생활 기록을 한곳에서 관리하고, AI 리포트의 판단 근거를 함께 확인하는 Android 앱입니다.
 
 - **담당:** 팀장으로 프로젝트를 진행하고, AI 리포트 검증 작업과 현장 시연을 맡았습니다.
-- **수상:** 한국컴퓨터정보학회 하계학술대회 우수논문상 · [수상 및 대표 시연 기록](https://github.com/hwisu-jung/dangyeon-portfolio#결과와-공개-범위)
-- **확인:** [프로젝트 상세](https://github.com/hwisu-jung/dangyeon-portfolio) · [학술논문](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12931707)
+- **확인:** [숫자 검증 코드와 실행 예제](https://github.com/hwisu-jung/dangyeon-portfolio#공개-코드-발췌) · [학술논문](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12931707)
 
 ### [맞춤형 복지정책 추천 앱](https://github.com/hwisu-jung/welfare-policy-app)
 
 전국 17개 시·도의 복지서비스를 모아 사용자가 자신의 조건에 맞는 정책 후보를 찾도록 돕는 Android 앱입니다.
 
 - **담당:** 복지로 API 연동과 정책 데이터 정리, 홈·지역별 정책 목록의 데이터 연결을 맡았습니다.
-- **수상:** 2025학년도 삼육대학교 SW프로젝트 경진대회 최우수상 · [프로젝트 수상 내역](https://github.com/hwisu-jung/welfare-policy-app#결과와-소스)
-- **확인:** [프로젝트 상세 및 기여 커밋](https://github.com/hwisu-jung/welfare-policy-app) · [개인 포크의 소스 코드](https://github.com/hwisu-jung/welfare-policy-app/tree/dev)
+- **확인:** [본인 기여 커밋](https://github.com/hwisu-jung/welfare-policy-app#제-역할과-변경-기록)
 
 ## 논문 · 오픈소스
 
