@@ -1,65 +1,43 @@
-# 정휘수 | Android · AI 애플리케이션
+# 정휘수 | Android · AI 앱 개발
 
-Android 앱을 개발하며 공공 API 연동, 데이터 저장, AI 응답 검증을 경험했습니다.
-코딩테스트는 Java로 알고리즘 문제를, MySQL로 SQL 문제를 풀며 준비하고 있습니다.
+Kotlin으로 Android 앱을 개발했습니다. 공공 API의 데이터를 앱 화면에 연결하고, 생성형 AI가 제시한 숫자를 사용자 기록과 대조하는 기능을 구현했습니다. 코딩테스트는 Java로 알고리즘을, MySQL로 SQL을 준비하고 있습니다.
 
 ## 대표 프로젝트
 
 ### [당연 · 제2형 당뇨병 자기관리 앱](projects/dangyeon/README.md)
 
-혈당·복약·생활 기록을 모아 관리하고, AI 리포트에서 판단에 사용한 근거를 확인하는 앱입니다.
+혈당·복약·생활 기록을 한곳에서 관리하고, AI 리포트의 판단 근거를 함께 확인하는 Android 앱입니다.
 
-- **역할:** 팀 약속 팀장, 건강기록 기반 다중 에이전트 AI 리포트 논문 공동저자, 인재페스티벌 현장 시연
-- **기술:** Kotlin · Jetpack Compose · Room · Firebase · Gemini API
-- **성과:** 한국컴퓨터정보학회 하계학술대회 우수논문상 · 2026 AI·SW 인재페스티벌 삼육대학교 대표 참가
+- **제가 맡은 일:** 팀장으로 프로젝트를 진행했습니다. AI 리포트에서 기록이나 참고 기준으로 확인할 수 없는 숫자가 사용자에게 표시되지 않도록 검증 로직을 보완했습니다.
+- **성과:** 한국컴퓨터정보학회 하계학술대회 우수논문상 · 2026 AI·SW 인재페스티벌 삼육대학교 대표 현장 시연
+- **확인:** [프로젝트 상세](projects/dangyeon/README.md) · [학술논문](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12931707)
 
 ### [맞춤형 복지정책 추천 앱](projects/welfare-policy/README.md)
 
-복지로 공공데이터를 바탕으로 사용자가 자신의 조건에 맞는 정책 후보를 찾도록 돕는 앱입니다.
+전국 17개 시·도의 복지서비스를 모아 사용자가 자신의 조건에 맞는 정책 후보를 찾도록 돕는 Android 앱입니다.
 
-- **역할:** 공공 API 연동·응답 파싱, Firestore 데이터 모델, 홈 및 지역별 정책 목록 데이터 연동
-- **기술:** Kotlin · Retrofit · OkHttp · Firestore · Gemini API
-- **성과:** 2025학년도 SW프로젝트 경진대회 최우수상 · [팀 원본 코드](https://github.com/cjm0423/2025SW/tree/dev)
+- **제가 맡은 일:** 복지로 API 응답을 파싱하고 Firestore 정책 데이터 모델을 개편했습니다. 홈과 지역별 목록에 데이터를 연결하고, 조회 실패와 검색 결과가 없는 경우를 구분했습니다.
+- **성과:** 2025학년도 삼육대학교 SW프로젝트 경진대회 최우수상
+- **확인:** [프로젝트 상세 및 기여 커밋](projects/welfare-policy/README.md) · [팀 원본 코드](https://github.com/cjm0423/2025SW/tree/dev)
 
-## 기술 스택
+## 논문 · 오픈소스
 
-| 분야 | 기술 |
+- **[건강기록 기반 다중 에이전트 AI 리포트와 자기관리 앱 ‘당연’](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12931707)** · 공동저자. 한국컴퓨터정보학회 2026년 하계학술대회 학술발표논문집 제34권 2호, 461–464쪽.
+- **[PyTorch 한국어 튜토리얼 #1033](https://github.com/PyTorchKR/tutorials-kr/pull/1033)** · Intel Neural Compressor 양자화 레시피를 한국어로 번역했습니다. 2025년 10월 병합.
+
+## 기술
+
+| 분야 | 사용 기술 |
 | --- | --- |
-| 언어 | Kotlin, Java, Python, C |
-| Android | Jetpack Compose, Room, WorkManager, Retrofit, OkHttp |
-| AI·데이터 | Gemini API, RAG, 다중 에이전트, Structured Output, Firebase, SQLite, MySQL |
+| Android | Kotlin, Jetpack Compose, Room, WorkManager |
+| API·데이터 | Retrofit, OkHttp, Firebase, SQLite |
+| AI | Gemini API, RAG, 다중 에이전트, 구조화 출력 검증 |
+| 코딩테스트 | Java, MySQL |
 
-## Publications
+## 수상 · 자격 · 활동
 
-**[제2형 당뇨병 진단 초기 성인의 통합 자기관리를 위한 모바일 애플리케이션 '당연' 개발: 건강기록 기반 다중 에이전트 AI 리포트를 중심으로](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12931707)**  
-*Development of a Mobile Application for Integrated Self-Care in Adults With Early-Stage Type 2 Diabetes: Focusing on a Multi-Agent AI Report Based on Health Records*
-
-이금선, **정휘수**, 권현석, 이회찬, 이지훈, 설미림 (삼육대학교)  
-한국컴퓨터정보학회 학술발표논문집 — 2026년 하계학술대회 논문집 제34권 2호, pp. 461–464 · 2026.07 · **우수논문상**
-
-진단 후 0–24개월 성인을 대상으로 복약 관리·알림, 혈당 기록, 생활습관 기록, 처방전 OCR, 다중 에이전트 리포트를 하나의 루틴으로 통합한 안드로이드 앱의 설계와 구현을 다룸. Kotlin·Jetpack Compose 기반 MVVM에 Room과 Firebase를 결합한 오프라인 우선 구조로 구현
-
-`제2형 당뇨병` `자기관리` `모바일 헬스` `생성형 AI` `다중 에이전트 시스템`
-
-## Open Source
-
-**[PyTorchKR/tutorials-kr](https://github.com/PyTorchKR/tutorials-kr)** — PyTorch 공식 튜토리얼 한국어 번역 저장소 Contributor
-
-- [Intel Neural Compressor 양자화 레시피](https://github.com/PyTorchKR/tutorials-kr/blob/master/recipes_source/intel_neural_compressor_for_pytorch.rst) 전문 번역 · Merged ([#1033](https://github.com/PyTorchKR/tutorials-kr/pull/1033), 2025.10)
-
-2025 오픈소스 컨트리뷰션 아카데미  
-과학기술정보통신부 주최 · 정보통신산업진흥원 주관
-
-## Awards
-
-| 수상 | 대회 | 주관 | 일자 |
-| --- | --- | --- | --- |
-| 우수논문상 | 제74차 하계학술대회 | 한국컴퓨터정보학회 | 2026.07 |
-| 최우수상 | 2025학년도 SW프로젝트 경진대회 | 삼육대학교 SW중심대학사업단 | 2025.10 |
-| 1위 | 2025학년도 동계 SW융합아이디어톤 | 삼육대학교 SW중심대학사업단 | 2026.03 |
-
-과학기술정보통신부 SW중심대학사업 (2021-0-01440)
-
-## Certificates & Activities
-
-정보처리기사 · SQLD · GDGoC Sahmyook University Member (2025–2026)
+- **2026.07** 한국컴퓨터정보학회 제74차 하계학술대회 우수논문상
+- **2026.03** 삼육대학교 동계 SW융합아이디어톤 1위
+- **2025.10** 삼육대학교 SW프로젝트 경진대회 최우수상
+- **자격:** 정보처리기사 · SQLD
+- **활동:** GDG on Campus 삼육대학교(2025–2026) · 2025 오픈소스 컨트리뷰션 아카데미
