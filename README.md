@@ -31,7 +31,7 @@
 ## 논문 · 오픈소스
 
 - **[건강기록 기반 다중 에이전트 AI 리포트와 자기관리 앱 ‘당연’](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12931707)** · 공동저자. 한국컴퓨터정보학회 2026년 하계학술대회 학술발표논문집 제34권 2호, 461–464쪽.
-- **[PyTorch 한국어 번역문](https://github.com/PyTorchKR/tutorials-kr/blob/0215c63556402250e98915c8be4074d107322043/recipes_source/intel_neural_compressor_for_pytorch.rst)** · Intel Neural Compressor 양자화 튜토리얼 번역. [병합 기록 #1033](https://github.com/PyTorchKR/tutorials-kr/pull/1033) · 2025.10
+- **[PyTorch 한국어 번역문](https://github.com/hwisu-jung/hwisu-jung/tree/main/docs/pytorch-ko#readme)** · Intel Neural Compressor 양자화 튜토리얼 번역. [병합 기록 #1033](https://github.com/PyTorchKR/tutorials-kr/pull/1033) · 2025.10
 
 ## 자격 · 활동
 
