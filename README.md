@@ -10,7 +10,7 @@
 
 - **내 역할:** 팀장으로 프로젝트를 진행했습니다. AI 리포트에 나온 숫자를 기록과 참고 기준에 대조하는 기능을 보완했습니다.
 - **성과:** 우수논문상 · 삼육대학교 대표 참가 및 현장 시연
-- **확인:** [시연 화면](https://github.com/hwisu-jung/dangyeon-portfolio#시연-화면) · [숫자 검증 코드와 실행 예제](https://github.com/hwisu-jung/dangyeon-portfolio#공개-코드-발췌) · [학술논문](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12931707)
+- **확인:** [시연 화면](https://github.com/hwisu-jung/dangyeon-portfolio#시연-화면) · [제 역할과 실제 코드](https://github.com/hwisu-jung/dangyeon-portfolio#제-역할과-구현-코드) · [학술논문](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12931707)
 
 ### [맞춤형 복지정책 추천 앱](https://github.com/hwisu-jung/welfare-policy-app)
 
