@@ -6,11 +6,11 @@
 
 ### [제2형 당뇨병 자기관리 앱](https://github.com/hwisu-jung/dangyeon-portfolio)
 
-혈당·복약·생활 기록을 한곳에서 관리하고, AI 리포트가 참고한 근거를 함께 볼 수 있는 Android 앱입니다.
+혈당·복약·생활 기록을 모아 보고, AI 리포트의 판단 근거를 확인할 수 있는 Android 앱입니다.
 
-- **내 역할:** 팀장으로 프로젝트를 진행했습니다. AI 리포트의 수치와 출처를 확인하는 기능을 보완하고, 판단 근거 상세 화면과 리포트 보관함을 구현했습니다.
-- **성과:** 우수논문상 · 삼육대학교 대표 참가 및 현장 시연
-- **확인:** [시연 화면](https://github.com/hwisu-jung/dangyeon-portfolio#시연-화면) · [Android 앱·서버 소스](https://github.com/hwisu-jung/dangyeon-portfolio/tree/main/source) · [리포트 검증 코드와 테스트](https://github.com/hwisu-jung/dangyeon-portfolio/blob/main/docs/report-contributions.md#1-기록과-근거-출처-확인) · [근거 상세 화면](https://github.com/hwisu-jung/dangyeon-portfolio/blob/main/docs/evidence-detail-screen.md) · [리포트 저장 코드](https://github.com/hwisu-jung/dangyeon-portfolio/blob/main/docs/report-archive-storage.md) · [학술논문](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12931707)
+- **내 역할:** 팀장. AI 리포트의 수치와 출처를 확인하는 기능을 보완하고, 근거 상세 화면과 리포트 저장 기능을 구현했습니다.
+- **성과:** 학술대회 우수논문상 · 삼육대학교 대표로 인재페스티벌 현장 시연
+- [시연 화면](https://github.com/hwisu-jung/dangyeon-portfolio#시연-화면) · [내가 맡은 코드](https://github.com/hwisu-jung/dangyeon-portfolio#제-역할과-구현-코드) · [앱·서버 소스](https://github.com/hwisu-jung/dangyeon-portfolio/tree/main/source)
 
 ### [맞춤형 복지정책 추천 앱](https://github.com/hwisu-jung/welfare-policy-app)
 
