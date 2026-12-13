@@ -1,6 +1,6 @@
-# 정휘수 | AI 응용 소프트웨어 개발
+# 정휘수 | 백엔드 · AI 응용 소프트웨어 개발
 
-복지정책 앱에서는 공공데이터를 화면에 연결했고, 당뇨병 앱에서는 AI 리포트에 기록에 없는 숫자가 표시되지 않도록 검증 기능을 보완했습니다.
+Java·Spring Boot로 팀 프로젝트 관리 서비스의 일정·회의록·산출물 API와 실시간 채팅을 구현했습니다. 복지정책 앱에서는 공공데이터를 화면에 연결했고, 당뇨병 앱에서는 AI 리포트에 기록에 없는 숫자가 표시되지 않도록 검증 기능을 보완했습니다.
 
 ## 대표 프로젝트
 
@@ -26,8 +26,8 @@
 
 팀 일정과 회의록, 산출물을 한곳에서 관리하는 웹 서비스입니다.
 
-- **내 역할:** Java·Spring Boot로 일정 등록·조회와 회의록 등록·조회 API를 구현했습니다.
-- **기술:** Java · Spring Boot · MySQL
+- **내 역할:** Java·Spring Boot로 일정·회의록·산출물 API와 WebSocket 실시간 채팅, 통합 검색을 구현했습니다.
+- **기술:** Java · Spring Boot · Spring Data JPA · MySQL
 - **확인:** [내가 맡은 코드](https://github.com/hwisu-jung/capstone-manager-portfolio#제-역할과-변경-기록) · [팀 원본 저장소](https://github.com/mk8048/Sanhak_CapstoneDesign) · [구조도](https://github.com/hwisu-jung/capstone-manager-portfolio#시스템-아키텍처)
 
 ## 수상 · 대표 활동
@@ -47,4 +47,4 @@
 
 - 정보처리기사 · SQLD
 - GDG on Campus 삼육대학교(2025–2026) · 2025 오픈소스 컨트리뷰션 아카데미
-- 코딩테스트: 알고리즘 : Java, SQL : MySQL
+- 코딩테스트: 알고리즘은 Java, SQL은 MySQL
