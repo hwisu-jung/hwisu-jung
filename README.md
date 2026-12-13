@@ -20,6 +20,14 @@
 - **성과:** 교내 SW프로젝트 경진대회 최우수상
 - **확인:** [시연 화면](https://github.com/hwisu-jung/welfare-policy-app#시연-화면) · [홈 화면에 정책 데이터를 연결한 코드 변경](https://github.com/hwisu-jung/welfare-policy-app/commit/0851f541e48aa373f104dd47ba3a6cf2981c66a4)
 
+### [팀 프로젝트 관리 웹 서비스](https://github.com/hwisu-jung/capstone-manager-portfolio)
+
+팀 일정과 회의록, 산출물을 한곳에서 관리하는 웹 서비스입니다.
+
+- **내 역할:** Java·Spring Boot로 일정 등록·조회와 회의록 등록·조회 API를 구현했습니다.
+- **기술:** Java · Spring Boot · MySQL
+- **확인:** [내가 맡은 코드](https://github.com/hwisu-jung/capstone-manager-portfolio#제-역할과-변경-기록) · [팀 원본 저장소](https://github.com/mk8048/Sanhak_CapstoneDesign)
+
 ## 수상 · 대표 활동
 
 | 프로젝트 | 수상·활동 | 시기 |
