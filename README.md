@@ -10,7 +10,7 @@
 
 - **내 역할:** 팀장. AI 리포트의 수치와 출처를 확인하는 기능을 보완하고, 근거 상세 화면과 리포트 저장 기능을 구현했습니다.
 - **성과:** 학술대회 우수논문상 · 삼육대학교 대표로 인재페스티벌 현장 시연
-- [시연 화면](https://github.com/hwisu-jung/dangyeon-portfolio#시연-화면) · [내가 맡은 코드](https://github.com/hwisu-jung/dangyeon-portfolio#제-역할과-구현-코드) · [앱·서버 소스](https://github.com/hwisu-jung/dangyeon-portfolio/tree/main/source)
+- **확인:** [시연 화면](https://github.com/hwisu-jung/dangyeon-portfolio#시연-화면) · [내가 맡은 코드](https://github.com/hwisu-jung/dangyeon-portfolio#제-역할과-구현-코드) · [앱·서버 소스](https://github.com/hwisu-jung/dangyeon-portfolio/tree/main/source)
 
 ### [맞춤형 복지정책 추천 앱](https://github.com/hwisu-jung/welfare-policy-app)
 
