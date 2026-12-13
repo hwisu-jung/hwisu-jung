@@ -8,9 +8,9 @@
 
 혈당·복약·생활 기록을 한곳에서 관리하고, AI 리포트가 참고한 근거를 함께 볼 수 있는 Android 앱입니다.
 
-- **내 역할:** 팀장으로 프로젝트를 진행했습니다. AI 리포트에 나온 숫자를 기록과 참고 기준에 대조하는 기능을 보완했습니다.
+- **내 역할:** 팀장으로 프로젝트를 진행했습니다. AI 리포트의 수치와 출처를 확인하는 기능을 보완하고, 판단 근거 상세 화면과 리포트 보관함을 구현했습니다.
 - **성과:** 우수논문상 · 삼육대학교 대표 참가 및 현장 시연
-- **확인:** [시연 화면](https://github.com/hwisu-jung/dangyeon-portfolio#시연-화면) · [제 역할과 실제 코드](https://github.com/hwisu-jung/dangyeon-portfolio#제-역할과-구현-코드) · [학술논문](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12931707)
+- **확인:** [시연 화면](https://github.com/hwisu-jung/dangyeon-portfolio#시연-화면) · [리포트 검증 코드와 테스트](https://github.com/hwisu-jung/dangyeon-portfolio/blob/main/docs/report-contributions.md#1-기록과-근거-출처-확인) · [근거 상세 화면](https://github.com/hwisu-jung/dangyeon-portfolio/blob/main/docs/evidence-detail-screen.md) · [리포트 저장 코드](https://github.com/hwisu-jung/dangyeon-portfolio/blob/main/docs/report-archive-storage.md) · [학술논문](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12931707)
 
 ### [맞춤형 복지정책 추천 앱](https://github.com/hwisu-jung/welfare-policy-app)
 
