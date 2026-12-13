@@ -11,7 +11,7 @@
 - **내 역할:** 팀장. AI 리포트의 수치와 출처를 확인하는 기능을 보완하고, 근거 상세 화면과 리포트 저장 기능을 구현했습니다.
 - **성과:** 학술대회 우수논문상 · 삼육대학교 대표로 인재페스티벌 현장 시연
 - **기술:** Jetpack Compose · Room · Firebase · Gemini API
-- **확인:** [시연 화면](https://github.com/hwisu-jung/dangyeon-portfolio#시연-화면) · [내가 맡은 코드](https://github.com/hwisu-jung/dangyeon-portfolio#제-역할과-구현-코드) · [앱·서버 소스](https://github.com/hwisu-jung/dangyeon-portfolio/tree/main/source)
+- **확인:** [시연 화면](https://github.com/hwisu-jung/dangyeon-portfolio#시연-화면) · [내가 맡은 코드](https://github.com/hwisu-jung/dangyeon-portfolio#제-역할과-구현-코드) · [앱·서버 소스](https://github.com/hwisu-jung/dangyeon-portfolio/tree/main/source) · [구조도](https://github.com/hwisu-jung/dangyeon-portfolio#시스템-아키텍처)
 
 ### [맞춤형 복지정책 추천 앱](https://github.com/hwisu-jung/welfare-policy-app)
 
@@ -20,7 +20,7 @@
 - **내 역할:** 복지로 API를 연동해 정책 데이터를 정리하고, 앱의 홈·지역별 정책 목록에 연결했습니다.
 - **성과:** 교내 SW프로젝트 경진대회 최우수상
 - **기술:** Retrofit · Firestore · Gemini API
-- **확인:** [시연 화면](https://github.com/hwisu-jung/welfare-policy-app#시연-화면) · [홈 화면에 정책 데이터를 연결한 코드 변경](https://github.com/hwisu-jung/welfare-policy-app/commit/0851f541e48aa373f104dd47ba3a6cf2981c66a4)
+- **확인:** [시연 화면](https://github.com/hwisu-jung/welfare-policy-app#시연-화면) · [홈 화면에 정책 데이터를 연결한 코드 변경](https://github.com/hwisu-jung/welfare-policy-app/commit/0851f541e48aa373f104dd47ba3a6cf2981c66a4) · [구조도](https://github.com/hwisu-jung/welfare-policy-app#시스템-아키텍처)
 
 ### [팀 프로젝트 관리 웹 서비스](https://github.com/hwisu-jung/capstone-manager-portfolio)
 
@@ -28,7 +28,7 @@
 
 - **내 역할:** Java·Spring Boot로 일정 등록·조회와 회의록 등록·조회 API를 구현했습니다.
 - **기술:** Java · Spring Boot · MySQL
-- **확인:** [내가 맡은 코드](https://github.com/hwisu-jung/capstone-manager-portfolio#제-역할과-변경-기록) · [팀 원본 저장소](https://github.com/mk8048/Sanhak_CapstoneDesign)
+- **확인:** [내가 맡은 코드](https://github.com/hwisu-jung/capstone-manager-portfolio#제-역할과-변경-기록) · [팀 원본 저장소](https://github.com/mk8048/Sanhak_CapstoneDesign) · [구조도](https://github.com/hwisu-jung/capstone-manager-portfolio#시스템-아키텍처)
 
 ## 수상 · 대표 활동
 
