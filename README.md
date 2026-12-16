@@ -1,4 +1,4 @@
-# 정휘수 | Android · 백엔드 응용 소프트웨어 개발
+# 정휘수 | Android 앱 개발
 
 - **제2형 당뇨병 자기관리 앱** — 교내 동계 SW융합아이디어톤 1위 기획을 SW산학협력 과제로 개발. 진료지침 조회 RAG와 AI 리포트 수치·출처 검증 담당
 - **맞춤형 복지정책 추천 앱** — 복지로 공공 API를 연동해 정책 데이터를 홈·지역별 목록에 연결
@@ -45,9 +45,3 @@
 ## 오픈소스
 
 - **[PyTorch 한국어 번역문](https://github.com/hwisu-jung/hwisu-jung/blob/main/docs/pytorch-ko/README.md):** Intel Neural Compressor 양자화 튜토리얼 번역. [병합 기록 #1033](https://github.com/PyTorchKR/tutorials-kr/pull/1033) · 2025.10
-
-## 자격 · 활동
-
-- 정보처리기사 · SQLD
-- GDG on Campus 삼육대학교(2025–2026) · 2025 오픈소스 컨트리뷰션 아카데미
-- 코딩테스트: 알고리즘은 Java, SQL은 MySQL
