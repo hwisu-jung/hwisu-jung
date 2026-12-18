@@ -1,4 +1,4 @@
-# 정휘수 | Android · 백엔드 개발
+# 정휘수 | Android 앱 개발
 
 - **제2형 당뇨병 자기관리 앱** — 교내 동계 SW융합아이디어톤 1위 기획을 SW산학협력 과제로 개발. 진료지침 조회 RAG와 AI 리포트 수치·출처 검증 담당
 - **맞춤형 복지정책 추천 앱** — 복지로 공공 API를 연동해 정책 데이터를 홈·지역별 목록에 연결
@@ -14,7 +14,7 @@
 - **성과:** 학술대회 우수논문상 · 교내 SW산학협력팀 10개 중 1위로 삼육대학교 대표 선발, 인재페스티벌 현장 시연
 - **논문:** [제2형 당뇨병 진단 초기 성인의 통합 자기관리를 위한 모바일 애플리케이션 ‘당연’ 개발](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12931707) · 한국컴퓨터정보학회 제74차 하계학술대회 논문집 34(2), 2026.07 (공동저자)
 - **기술:** Jetpack Compose · Room · Firebase · Gemini API
-- **확인:** [시연 화면](https://github.com/hwisu-jung/dangyeon-portfolio#시연-화면) · [내가 맡은 코드](https://github.com/hwisu-jung/dangyeon-portfolio#제-역할과-구현-코드) · [앱·서버 소스](https://github.com/hwisu-jung/dangyeon-portfolio/tree/main/source) · [구조도](https://github.com/hwisu-jung/dangyeon-portfolio#시스템-아키텍처)
+- **확인:** [시연 화면](https://github.com/hwisu-jung/dangyeon-portfolio) · [내가 맡은 코드](https://github.com/hwisu-jung/dangyeon-portfolio#제-역할과-구현-코드) · [앱·서버 소스](https://github.com/hwisu-jung/dangyeon-portfolio/tree/main/source) · [구조도](https://github.com/hwisu-jung/dangyeon-portfolio#시스템-아키텍처)
 
 ### [맞춤형 복지정책 추천 앱](https://github.com/hwisu-jung/welfare-policy-app)
 
