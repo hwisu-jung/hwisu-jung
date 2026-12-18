@@ -7,11 +7,9 @@
 
 ## 제 역할과 변경 기록
 
-| 담당 | 작업 | 확인 링크 |
-| --- | --- | --- |
-| 공공 API 연동 | 복지정책 API 요청과 응답 파싱 오류 수정 | [API 연동 변경](https://github.com/cjm0423/2025SW/commit/24f6052e8fc2b62bd69707e677f080ae1f4d1421) |
-| Firestore | 정책 데이터를 저장하는 모델 개편 및 관련 오류 수정 | [Firestore 모델 변경](https://github.com/cjm0423/2025SW/commit/a8c7342c39076d744a8eaa4f288c16cf1d45ee77) |
-| 앱 데이터 연결 | 홈 화면에 API 결과를 연결하고, 지역별 목록의 데이터 흐름과 표시 상태 개선 | [홈 API 연동](https://github.com/cjm0423/2025SW/commit/0851f541e48aa373f104dd47ba3a6cf2981c66a4) · [지역별 정책 흐름](https://github.com/cjm0423/2025SW/commit/9850b68f525aae12b553c520ed1d9eb48da8dc89) |
+- **공공 API 연동** — 복지정책 API 요청과 응답 파싱 오류 수정 ([API 연동 변경](https://github.com/cjm0423/2025SW/commit/24f6052e8fc2b62bd69707e677f080ae1f4d1421))
+- **Firestore** — 정책 데이터를 저장하는 모델 개편 및 관련 오류 수정 ([Firestore 모델 변경](https://github.com/cjm0423/2025SW/commit/a8c7342c39076d744a8eaa4f288c16cf1d45ee77))
+- **앱 데이터 연결** — 홈 화면에 API 결과를 연결하고, 지역별 목록의 데이터 흐름과 표시 상태 개선 ([홈 API 연동](https://github.com/cjm0423/2025SW/commit/0851f541e48aa373f104dd47ba3a6cf2981c66a4) · [지역별 정책 흐름](https://github.com/cjm0423/2025SW/commit/9850b68f525aae12b553c520ed1d9eb48da8dc89))
 
 ## 데이터는 어떻게 흐르나요?
 
