@@ -23,7 +23,7 @@
 - **내 역할:** 복지로 API를 연동해 정책 데이터를 정리하고, 앱의 홈·지역별 정책 목록에 연결했습니다.
 - **성과:** 교내 SW프로젝트 경진대회 최우수상
 - **기술:** Retrofit · Firestore · Gemini API
-- **확인:** [시연 화면](https://github.com/hwisu-jung/welfare-policy-app#시연-화면) · [내가 맡은 코드](https://github.com/hwisu-jung/welfare-policy-app#제-역할과-변경-기록) · [팀 원본 저장소](https://github.com/cjm0423/2025SW/tree/dev) · [구조도](https://github.com/hwisu-jung/welfare-policy-app#시스템-아키텍처)
+- **확인:** [시연 화면](https://github.com/hwisu-jung/welfare-policy-app#시연-화면) · [내가 맡은 코드](https://github.com/hwisu-jung/welfare-policy-app#제-역할과-변경-기록) · [팀 원본 저장소](https://github.com/cjm0423/2025SW) · [구조도](https://github.com/hwisu-jung/welfare-policy-app#시스템-아키텍처)
 
 ### [팀 프로젝트 관리 웹 서비스](https://github.com/hwisu-jung/capstone-manager-portfolio)
 
